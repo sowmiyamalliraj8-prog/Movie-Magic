@@ -45,7 +45,7 @@ function Booking({ movie, theatre, showTime, onConfirm, onBack }) {
 
         const params = new URLSearchParams(searchDetails)
 
-        const url = `http://localhost:5000/api/bookings/seats?${params}`
+        const url = `https://movie-magic-backend.onrender.com/api/bookings/seats?${params}`
 
         console.log('Seat API URL:', url)
 

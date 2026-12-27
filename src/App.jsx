@@ -10,6 +10,8 @@ import Payment from './pages/Payment'
 import PaymentSuccess from './pages/PaymentSuccess'
 import MyBookings from './pages/MyBookings'
 
+const API_URL = 'https://movie-magic-backend.onrender.com/api/bookings'
+
 function App() {
   const [page, setPage] = useState('home')
   const [selectedMovie, setSelectedMovie] = useState(null)
@@ -90,9 +92,7 @@ function App() {
 
     const fetchBookings = async () => {
       try {
-        const response = await fetch(
-          'http://localhost:5000/api/bookings'
-        )
+        const response = await fetch(API_URL)
 
         if (!response.ok) {
           throw new Error('Unable to fetch bookings')
@@ -123,16 +123,13 @@ function App() {
         phoneNumber: selectedBooking.phone
       }
 
-      const response = await fetch(
-        'http://localhost:5000/api/bookings',
-        {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json'
-          },
-          body: JSON.stringify(bookingData)
-        }
-      )
+      const response = await fetch(API_URL, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(bookingData)
+      })
 
       const data = await response.json()
 
@@ -153,12 +150,9 @@ function App() {
   // Cancel Booking
   const handleCancel = async (id) => {
     try {
-      const response = await fetch(
-        `http://localhost:5000/api/bookings/${id}`,
-        {
-          method: 'DELETE'
-        }
-      )
+      const response = await fetch(`${API_URL}/${id}`, {
+        method: 'DELETE'
+      })
 
       if (!response.ok) {
         throw new Error('Unable to cancel booking')
