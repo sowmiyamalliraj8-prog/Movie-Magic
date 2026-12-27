@@ -1,0 +1,119 @@
+
+.my-bookings-page {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.my-bookings-page h1 {
+  color: #ff3838;
+  margin-bottom: 15px;
+}
+
+.booking-subtitle {
+  color: #aaa;
+  margin-bottom: 35px;
+}
+
+.booking-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.booking-card {
+  background: #222;
+  width: 350px;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: left;
+  border: 1px solid #333;
+}
+
+.booking-card h2 {
+  color: #ff3838;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.booking-info p {
+  margin: 15px 0;
+  color: #ddd;
+}
+
+.booking-info strong {
+  color: white;
+}
+
+.booking-status {
+  background: #174d28;
+  color: lightgreen;
+  text-align: center;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+.cancel-booking-btn {
+  background: #cc0000;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-booking-btn:hover {
+  background: #ff3838;
+}
+
+.empty-bookings {
+  background: #222;
+  padding: 50px 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.empty-bookings h2 {
+  margin-bottom: 20px;
+}
+
+.empty-bookings p {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.empty-bookings button {
+  background: #ff3838;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-home-btn {
+  margin-top: 35px;
+  background: #444;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-home-btn:hover {
+  background: #666;
+}
+
+@media (max-width: 450px) {
+  .booking-card {
+    width: 100%;
+  }
+}

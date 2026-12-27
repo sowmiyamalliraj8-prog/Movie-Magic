@@ -1,0 +1,151 @@
+
+.booking-page {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.booking-page h1 {
+  color: #ff3838;
+  margin-bottom: 35px;
+}
+
+.booking-movie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  background: #222;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.booking-movie img {
+  width: 130px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.booking-movie h2 {
+  margin-bottom: 15px;
+}
+
+.booking-movie p {
+  color: #ccc;
+}
+
+.booking-details {
+  margin: 30px auto;
+}
+
+.booking-details label {
+  display: block;
+  margin: 15px;
+}
+
+.booking-details input,
+.booking-details select {
+  padding: 12px;
+  width: 250px;
+  border-radius: 6px;
+  border: none;
+  background: #eee;
+}
+
+.booking-page h2 {
+  margin: 25px;
+}
+
+.screen {
+  background: white;
+  color: black;
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 12px;
+  border-radius: 50% 50% 5px 5px;
+}
+
+.seat-container {
+  display: grid;
+  grid-template-columns: repeat(6, 45px);
+  justify-content: center;
+  gap: 12px;
+  margin: 30px auto;
+}
+
+.seat {
+  background: #444;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.seat:hover {
+  background: #777;
+}
+
+.seat.selected {
+  background: green;
+}
+
+.seat.booked {
+  background: red;
+  cursor: not-allowed;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 25px;
+  flex-wrap: wrap;
+}
+
+.confirm-btn {
+  background: #ff3838;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+.back-btn {
+  background: #444;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.confirm-btn:hover {
+  background: #cc0000;
+}
+
+.back-btn:hover {
+  background: #666;
+}
+
+@media (max-width: 500px) {
+  .booking-movie {
+    flex-direction: column;
+  }
+
+  .seat-container {
+    grid-template-columns: repeat(6, 35px);
+    gap: 8px;
+  }
+
+  .seat {
+    padding: 8px;
+  }
+}

@@ -1,0 +1,86 @@
+
+.theatre-page {
+  min-height: 100vh;
+  background: #101010;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.theatre-page h1 {
+  color: #ff4444;
+  margin-bottom: 20px;
+}
+
+.theatre-page h3 {
+  margin-bottom: 30px;
+}
+
+.theatre-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.theatre-card {
+  background: #222;
+  padding: 25px;
+  width: 300px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 0 10px #333;
+}
+
+.theatre-card h2 {
+  color: #ff4444;
+  margin-bottom: 15px;
+}
+
+.theatre-card p {
+  margin: 12px 0;
+}
+
+.theatre-card h4 {
+  margin-top: 20px;
+}
+
+.show-times {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.show-times button {
+  padding: 10px;
+  background: #333;
+  border: 1px solid #ff4444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.show-times button:hover {
+  background: #ff4444;
+}
+
+.theatre-back {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: #555;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .theatre-page {
+    padding: 20px;
+  }
+
+  .theatre-card {
+    width: 100%;
+  }
+}

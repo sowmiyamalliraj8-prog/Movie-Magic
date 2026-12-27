@@ -1,0 +1,104 @@
+
+.payment-page {
+  min-height: 100vh;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.payment-card {
+  background: #222;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.payment-card h1 {
+  color: #ff3838;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.payment-card > p {
+  text-align: center;
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+.payment-summary {
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.payment-summary h2 {
+  color: #ff5555;
+  margin-bottom: 15px;
+}
+
+.payment-summary p {
+  margin: 12px 0;
+  color: #ddd;
+}
+
+.payment-card h3 {
+  margin-bottom: 15px;
+}
+
+.payment-card label {
+  display: block;
+  background: #333;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.payment-card label input {
+  margin-right: 12px;
+  accent-color: #ff3838;
+}
+
+.payment-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #ff3838;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.payment-card button:hover {
+  background: #cc0000;
+}
+
+.payment-card .payment-back {
+  background: #444;
+}
+
+.payment-card .payment-back:hover {
+  background: #666;
+}
+
+.payment-card .demo-note {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 20px;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .payment-card {
+    padding: 20px;
+  }
+}
